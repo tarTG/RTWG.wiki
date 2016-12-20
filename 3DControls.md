@@ -1,3 +1,3 @@
 * Light Position
-* Height Facotr
+* Height Factor
 * Water Speed
