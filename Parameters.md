@@ -90,8 +90,8 @@ Maximum of tectonic plates, if a new tectonic is [generated.](https://github.com
 Percent of overlapping crust that is folded during active plate tectonic.
 
 ### Aggr Overlap Rel
-% of overlapping area -> aggregation.
+percentage of overlapping area -> aggregation.
 
 ### Aggr Overlap Abs
-# of overlapping pixels -> aggregation.
+number of overlapping pixels -> aggregation.
 
