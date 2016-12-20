@@ -63,10 +63,35 @@ This value defines, how strong the local pressure is applied into the wind speed
 This value defines, how fast the distortion texture is moved.
 
 ### windNoiseRoughness
-This value defines the roughness of the distrotion texture if a new one is generated
+This value defines the roughness of the distortion texture if a new one is generated.
 
+### windNoiseTurbulence
+This value defines the turbulence of the distortion texture if a new one is generated.
 
-
+### New Distortion
+Generate a new distortion texture. This will halt the simulation for a short time until the new texture is generated.
 
 ## Ice
+### iceTemperature
+This value defines, at which temperature ice is generated. If the value is -1, no ice will be generated.
+
 ## Tectonic
+### Noise Roughness 
+Defines the Roughness of the landscape, if a new one is [generated](https://github.com/tarTG/RTWG/wiki/Parameters_General#new-world).
+
+### SeaLevel
+Defines the sea level, if a new world is [generated](https://github.com/tarTG/RTWG/wiki/Parameters_General#new-world).
+If the value is 0, no ocean will be present. If the value is 1, no land will be present.
+
+### max Plates
+Maximum of tectonic plates, if a new tectonic is [generated.](https://github.com/tarTG/RTWG/wiki/Parameters_Activation#new-tectonic)
+
+### folding Ration
+Percent of overlapping crust that is folded during active plate tectonic.
+
+### Aggr Overlap Rel
+% of overlapping area -> aggregation.
+
+### Aggr Overlap Abs
+# of overlapping pixels -> aggregation.
+
